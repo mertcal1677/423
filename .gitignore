@@ -1,0 +1,105 @@
+# ============================
+# Data & model artifacts
+# ============================
+# Eğitim/test verisi (büyük) — repo dışı tutulur
+train/
+test/
+*.csv
+!requirements*.csv
+# Büyük model/ağırlık dosyaları
+*.pt
+*.pth
+*.h5
+*.onnx
+*.ckpt
+*.bin
+*.safetensors
+*.tflite
+*.pb
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.pickle
+
+# Submission/output
+submissions/
+outputs/
+runs/
+logs/
+wandb/
+mlruns/
+
+# ============================
+# Python
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.conda/
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# Testing / coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Type checkers
+.mypy_cache/
+.pyre/
+.pytype/
+
+# ============================
+# IDE / Editor
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ============================
+# OS / misc
+# ============================
+*.log
+*.tmp
+*.bak
